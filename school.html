@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kommera Sri Charith</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: radial-gradient(circle at top, #0a0f2c, #000814);
+    color: white;
+    scroll-behavior: smooth;
+}
+
+header {
+    text-align: center;
+    padding: 80px 20px;
+    animation: fadeIn 2s ease-in;
+}
+
+header h1 {
+    font-size: 42px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #00bfff;
+    color: black;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #009acd;
+}
+
+section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+/* FIX: remove underline from links */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.card {
+    background: rgba(0,191,255,0.1);
+    padding: 20px;
+    border-radius: 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,191,255,0.4);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0,0,0,0.5);
+}
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(-20px);} 
+    to {opacity: 1; transform: translateY(0);} 
+}
+
+/* Stars Animation */
+.stars {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  overflow: hidden;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+.stars span {
+  position: absolute;
+  display: block;
+  width: 2px;
+  height: 2px;
+  background: white;
+  animation: moveStars linear infinite;
+}
+
+@keyframes moveStars {
+  from { transform: translateY(0); }
+  to { transform: translateY(-1000px); }
+}
+
+.youtube-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: red;
+  color: white;
+  text-decoration: none;
+  border-radius: 25px;
+}
+
+.youtube-btn:hover {
+  background: darkred;
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="stars" id="stars"></div>
+
+<header>
+    <h1>Kommera Sri Charith</h1>
+    <p>Class 10 Student | Innovator | Creator 🚀</p>
+    <p>Passionate about Technology, Innovation & Creative Projects</p>
+    <a href="#completed" class="btn">Explore Projects</a>
+<a href="https://www.youtube.com/@SHIVASAIENTERTAINMENTCHANNEL" target="_blank" class="youtube-btn">▶ Visit My YouTube Channel</a>
+</header>
+
+<section>
+    <h2>🌟 My Interests & Skills</h2>
+    <p>🏏 Cricket | 📚 Reading Books | 🌊 Swimming</p>
+    <p>💻 HTML Basics | 🎬 Editing | 🌐 Website Creation</p>
+</section>
+
+<section id="completed">
+    <h2>✅ Completed Projects</h2>
+
+    <div class="grid">
+
+        <a href="smart_expense_tracker.html" target="_blank">
+            <div class="card">
+                <h3>Monthly Expense Calculator</h3>
+                <p>Click to view project document</p>
+            </div>
+        </a>
+
+        <a href="ori.html" target="_blank">
+            <div class="card">
+                <h3>QR Owner Details</h3>
+                <p>Click to view project document</p>
+            </div>
+        </a>
+
+        <a href="fa4_prtion.html" target="_blank">
+            <div class="card">
+                <h3>Flex & Flow App (flex and flow yoga.html)</h3>
+                <p>Click to view project document</p>
+            </div>
+        </a>
+
+    </div>
+</section>
+
+<section>
+    <h2>🚧 Upcoming Projects</h2>
+
+    <div class="grid">
+
+        <div class="card" onclick="alert('Yet to complete 🚀')">
+            <h3>Solar Charging Station</h3>
+        </div>
+
+        <div class="card" onclick="alert('Yet to complete 🚀')">
+            <h3>River Cleaning Robot</h3>
+        </div>
+
+        <div class="card" onclick="alert('Yet to complete 🚀')">
+            <h3>Solar Smart Tree</h3>
+        </div>
+
+        <div class="card" onclick="alert('Yet to complete 🚀')">
+            <h3>Rainwater Power Light</h3>
+        </div>
+
+        <div class="card" onclick="alert('Yet to complete 🚀')">
+            <h3>Bicycle Mobile Charger</h3>
+        </div>
+
+        <div class="card" onclick="alert('Yet to complete 🚀')">
+            <h3>Window Purifier</h3>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>📩 Contact & Social</h2>
+    <p>Email: kommerasricharith@gmail.com</p>
+    <p>Email: kommerasripad@gmail.com</p>
+    <p>Instagram: @kommera_sricharith</p>
+    <p>YouTube: Shiva Sai Entertainment (35K Subscribers)</p>
+</section>
+
+<footer>
+    <p>© 2026 Kommera Sri Charith</p>
+</footer>
+
+<script>
+// Generate Stars
+const starsContainer = document.getElementById('stars');
+for (let i = 0; i < 100; i++) {
+  let star = document.createElement('span');
+  star.style.left = Math.random() * 100 + 'vw';
+  star.style.top = Math.random() * 100 + 'vh';
+  star.style.animationDuration = (Math.random() * 5 + 5) + 's';
+  starsContainer.appendChild(star);
+}
+</script>
+
+</body>
+</html>
